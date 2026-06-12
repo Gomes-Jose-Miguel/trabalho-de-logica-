@@ -1,0 +1,5 @@
+1 Almeida_Luis_Neves 12
+2 Andre_Adao_Jacinto 20
+3 Gomes_Jose_Miguel 2.76
+4 Antonio_Samuel 03
+5 Gustavo_Xavier  9
